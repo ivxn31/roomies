@@ -31,7 +31,7 @@ const roommates = {
 			"Estropajos para trastes": "31/10/2026",
 			"Garrafón de agua": "10/11/2026",
 			"Jabón líquido para el baño": "31/10/2026",
-			"Luz": "pendiente",
+			"Luz": "27/11/2026",
 		},
 	},
 	ivan: {
@@ -79,7 +79,6 @@ const roommateMeta = {
 const roommateOrder = ["ivan", "osmar", "cesar"];
 
 const turnOverrides = {
-	"Luz": "osmar",
 	"Bolsa de asa": "cesar",
 	"Servilletas": "cesar",
 	"Jabón para trastes": "cesar",

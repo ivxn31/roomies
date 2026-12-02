@@ -61,7 +61,7 @@ const roommates = {
 			"Jabón para trastes": "pendiente",
 			"Papel de baño": "pendiente",
 			"Estropajos para trastes": "pendiente",
-			"Garrafón de agua": "05/11/2026",
+			"Garrafón de agua": "01/12/2026",
 			"Jabón líquido para el baño": "pendiente",
 			"Luz": "pendiente",
 		},

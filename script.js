@@ -29,7 +29,7 @@ const roommates = {
 			"Jabón para trastes": "31/10/2026",
 			"Papel de baño": "31/10/2026",
 			"Estropajos para trastes": "31/10/2026",
-			"Garrafón de agua": "10/11/2026",
+			"Garrafón de agua": "07/12/2026",
 			"Jabón líquido para el baño": "31/10/2026",
 			"Luz": "27/11/2026",
 		},
